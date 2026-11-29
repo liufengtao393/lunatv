@@ -62,3 +62,5 @@ crash-reports.jsonl
 
 # sqlite data
 data/
+.prisma-composer/
+.alchemy/
